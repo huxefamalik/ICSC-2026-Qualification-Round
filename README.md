@@ -4,7 +4,7 @@ Python solutions submitted for the Qualification Round of the International Comp
 
 ## Achievement
 
-Received a special honour from ICSC for submitting code that was successfully evaluated and passed all test cases.
+Submitted Solutions and code for both Problems
 
 ## Solutions
 
